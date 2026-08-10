@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-accent="indigo">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Settings & Account Preferences | FlyRank</title>
+  <meta name="description" content="Manage your user profile, security preferences, 2FA, notification matrix, visual appearance themes, and API key access.">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="app-header">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+      </div>
+      <div class="brand-title">FlyRank <span>Settings</span></div>
+    </div>
+
+    <!-- Search Across Settings -->
+    <div class="search-bar">
+      <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      <input type="text" id="global-search-input" class="search-input" placeholder="Search settings (e.g. 2FA, Theme, Password)...">
+    </div>
+
+    <div class="header-user">
+      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80" id="header-avatar-img" class="header-avatar" alt="User Avatar">
+    </div>
+  </header>
+
+  <!-- Container -->
+  <div class="app-container">
+    <!-- Sidebar -->
+    <nav class="app-sidebar">
+      <div class="nav-heading">User Settings</div>
+      <button class="nav-item active" data-tab="profile">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 1 0-16 0"/></svg>
+        <span>Profile</span>
+      </button>
+      
+      <button class="nav-item" data-tab="security">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <span>Security & 2FA</span>
+      </button>
+
+      <button class="nav-item" data-tab="notifications">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+        <span>Notifications</span>
+      </button>
+
+      <button class="nav-item" data-tab="appearance">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 2.69l5.66 5.66a8 8 0 1 1-11.31 0z"/></svg>
+        <span>Appearance</span>
+      </button>
+
+      <button class="nav-item" data-tab="apiKeys">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"/></svg>
+        <span>API Keys</span>
+        <span class="nav-badge" id="key-count-badge">2</span>
+      </button>
+
+      <button class="nav-item" data-tab="privacy">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        <span>Privacy & Data</span>
+      </button>
+    </nav>
+
+    <!-- Main Content Tab Region -->
+    <main class="app-content" id="tab-content">
+      <!-- Active tab content renders here dynamically -->
+    </main>
+  </div>
+
+  <!-- Floating Unsaved Changes Bar -->
+  <div class="unsaved-bar" id="unsaved-bar">
+    <div class="unsaved-text">
+      <span class="unsaved-dot"></span>
+      You have unsaved changes
+    </div>
+    <div style="display: flex; gap: 0.75rem;">
+      <button class="btn btn-ghost" id="btn-discard-changes">Discard</button>
+      <button class="btn btn-primary" id="btn-save-changes">Save Changes</button>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Reusable Modal Overlay -->
+  <div class="modal-overlay" id="modal-overlay">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modal-title">Modal Title</h3>
+        <button type="button" class="btn btn-ghost" id="modal-close-btn" style="padding: 0.3rem 0.6rem;">✕</button>
+      </div>
+      <div id="modal-body"></div>
+      <div style="display: flex; justify-content: flex-end; gap: 0.75rem; margin-top: 1.5rem;" id="modal-footer">
+        <button class="btn btn-secondary" id="modal-cancel-btn">Cancel</button>
+        <button class="btn btn-primary" id="modal-confirm-btn">Confirm</button>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
