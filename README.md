@@ -1,105 +1,36 @@
-# Capstone Project
+This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Status](https://img.shields.io/badge/status-active-success.svg)]()
+## Getting Started
 
-> A comprehensive full-stack application engineered to solve real-world problems with scalable architecture, modern design patterns, and industry best practices.
+First, run the development server:
 
----
-
-## 📌 Project Overview
-
-The **Capstone Project** is an end-to-end software application designed to demonstrate modern software engineering principles, robust backend design, and an intuitive responsive user interface.
-
-### Background & Problem Statement
-In modern web applications, managing workflows, integrating data services efficiently, and providing seamless user interactions are critical challenges. Existing tools often suffer from rigid monolithic structures, poor maintainability, or lack of developer-friendly documentation. This project addresses these bottlenecks by providing a modular, maintainable, and high-performance application framework.
-
-### Core Objectives & Key Capabilities
-- **Scalable Architecture**: Built with modular components designed for high performance, ease of maintenance, and seamless feature expansion.
-- **Modern User Interface**: Features an interactive, accessible, and responsive visual design following modern web guidelines.
-- **Robust APIs & Service Integration**: Clean API interfaces with comprehensive validation, error handling, and structured data flow.
-- **Developer Experience**: Streamlined setup with clean directory structure, automated tooling, and standardized documentation.
-
----
-
-## 🛠️ Tech Stack & Ecosystem
-
-- **Frontend**: Modern JavaScript (ES6+), HTML5, CSS3
-- **Backend / Runtime**: Node.js / Express
-- **Package Manager**: npm
-- **Version Control**: Git & GitHub
-
----
-
-## 📁 Repository Structure
-
-```
-capstone-project/
-├── .gitignore         # Specifies untracked files (e.g. node_modules/)
-├── ANTIGRAVITY.md     # Project-specific guidelines and configuration
-├── LICENSE            # MIT License specifications
-└── README.md          # Project documentation and developer guide
-```
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-Before running the application, ensure you have the following installed:
-- [Node.js](https://nodejs.org/) (v18.0.0 or higher recommended)
-- [npm](https://www.npmjs.com/) (v9.0.0 or higher)
-
-### Installation
-
-1. **Clone the repository:**
-   ```bash
-   git clone https://github.com/your-username/capstone-project.git
-   cd capstone-project
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Set up Environment Variables:**
-   Create a `.env` file in the root directory and configure the environment settings:
-   ```env
-   PORT=3000
-   NODE_ENV=development
-   ```
-
-4. **Run the Application:**
-   ```bash
-   npm start
-   ```
-   For development with auto-reload:
-   ```bash
-   npm run dev
-   ```
-
----
-
-## 🧪 Testing & Quality Assurance
-
-To execute unit tests and lint checks:
 ```bash
-# Run tests
-npm test
-
-# Run linter
-npm run lint
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+# or
+bun dev
 ```
 
----
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-## 📄 License
+You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
-Distributed under the MIT License. See [LICENSE](LICENSE) for more details.
+This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
----
+## Learn More
 
-## 🤝 Contributing
+To learn more about Next.js, take a look at the following resources:
 
-Contributions, issues, and feature requests are welcome! Feel free to submit a pull request or open an issue.
+- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
+- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+
+You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+
+## Deploy on Vercel
+
+The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+
+Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
